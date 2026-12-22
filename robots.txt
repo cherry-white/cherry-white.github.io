@@ -1,0 +1,7 @@
+# 网站地图
+Sitemap: https://cherry-white.github.io/sitemap.xml
+
+# 允许所有搜索引擎
+User-agent: *
+Disallow:
+Allow: /

@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>樱白</title>
+  <subtitle>樱白（CherryWhite）的个人技术博客，专注游戏客户端开发、现代游戏引擎架构（Games104）、计算机图形渲染、Unity、虚幻引擎 UE5 以及 AI Agent 与 AIGC 工具链实践。</subtitle>
+  <link href="https://cherry-white.github.io/atom.xml" rel="self"/>
+  <link href="https://cherry-white.github.io/"/>
+  <updated>2026-12-20T05:00:00.000Z</updated>
+  <id>https://cherry-white.github.io/</id>
+  <author>
+    <name>樱白 - Cherry White</name>
+  </author>
+  <entry>
+    <title>Unity 开始让 AI Agent 直接改项目：游戏客户端工程师该准备什么</title>
+    <link href="https://cherry-white.github.io/posts/unity-ai-agent-game-client.html"/>
+    <id>https://cherry-white.github.io/posts/unity-ai-agent-game-client.html</id>
+    <published>2026-12-20T05:00:00.000Z</published>
+    <updated>2026-12-20T05:00:00.000Z</updated>
+    <summary>结合 2026 年 12 月 Unity 6.7 LTS、Unity CLI、Pipeline 与 Codely 的最新进展，从游戏客户端工程师视角梳理 AI Agent 进入 Unity 工程后的工作方式、能力边界和落地准备。</summary>
+    <category term="Career" scheme="https://cherry-white.github.io/categories/Career/"/>
+    <category term="AI" scheme="https://cherry-white.github.io/tags/AI/"/>
+    <category term="游戏开发" scheme="https://cherry-white.github.io/tags/游戏开发/"/>
+    <category term="Unity" scheme="https://cherry-white.github.io/tags/Unity/"/>
+    <category term="Agent" scheme="https://cherry-white.github.io/tags/Agent/"/>
+    <category term="工具链" scheme="https://cherry-white.github.io/tags/工具链/"/>
+  </entry>
+  <entry>
+    <title>游戏客户端 AI 应用 + AIGC 工具链工程师：需要学什么？怎么学？</title>
+    <link href="https://cherry-white.github.io/posts/game-client-ai-aigc-roadmap.html"/>
+    <id>https://cherry-white.github.io/posts/game-client-ai-aigc-roadmap.html</id>
+    <published>2026-01-01T02:00:00.000Z</published>
+    <updated>2026-01-01T02:00:00.000Z</updated>
+    <summary>系统梳理游戏客户端 AI 应用 + AIGC 工具链工程师的核心技能树、学习路线与实践建议，帮助有游戏开发背景的工程师向 AI 方向转型。</summary>
+    <category term="Career" scheme="https://cherry-white.github.io/categories/Career/"/>
+    <category term="AI" scheme="https://cherry-white.github.io/tags/AI/"/>
+    <category term="AIGC" scheme="https://cherry-white.github.io/tags/AIGC/"/>
+    <category term="游戏开发" scheme="https://cherry-white.github.io/tags/游戏开发/"/>
+    <category term="学习路线" scheme="https://cherry-white.github.io/tags/学习路线/"/>
+  </entry>
+  <entry>
+    <title>博客文章索引 - 全站文章导航</title>
+    <link href="https://cherry-white.github.io/posts/6a81f6bf.html"/>
+    <id>https://cherry-white.github.io/posts/6a81f6bf.html</id>
+    <published>2024-12-20T14:00:00.000Z</published>
+    <updated>2024-12-20T14:00:00.000Z</updated>
+    <summary>本站所有文章的分类索引导航，涵盖游戏引擎、Unity、虚幻引擎、GPU、配置安装等多个技术领域，方便快速定位和浏览感兴趣的内容。</summary>
+    <category term="索引" scheme="https://cherry-white.github.io/categories/索引/"/>
+    <category term="索引" scheme="https://cherry-white.github.io/tags/索引/"/>
+    <category term="导航" scheme="https://cherry-white.github.io/tags/导航/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - GPU驱动的几何管线-Nanite（二十二）</title>
+    <link href="https://cherry-white.github.io/posts/647e170e.html"/>
+    <id>https://cherry-white.github.io/posts/647e170e.html</id>
+    <published>2023-05-13T01:43:31.000Z</published>
+    <updated>2023-05-13T01:43:31.000Z</updated>
+    <summary>深入讲解虚幻5的GPU驱动几何管线Nanite，涵盖Mesh Cluster渲染、两阶段遮挡剔除、可见性缓冲区、虚拟几何表示与LoD选择、软硬件光栅化及虚拟阴影贴图等核心技术。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 动态全局光照和Lumen（二十一）</title>
+    <link href="https://cherry-white.github.io/posts/fd7746b4.html"/>
+    <id>https://cherry-white.github.io/posts/fd7746b4.html</id>
+    <published>2023-05-11T13:12:28.000Z</published>
+    <updated>2023-05-11T13:12:28.000Z</updated>
+    <summary>深入讲解动态全局光照技术与虚幻5的Lumen系统，涵盖RSM、LPV、VXGI、SSGI等实时GI算法，以及Lumen基于SDF光线追踪、辐射度缓存与屏幕空间探针的完整实现原理。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 面向数据编程与任务系统（二十）</title>
+    <link href="https://cherry-white.github.io/posts/8a707622.html"/>
+    <id>https://cherry-white.github.io/posts/8a707622.html</id>
+    <published>2023-05-10T12:46:25.000Z</published>
+    <updated>2023-05-10T12:46:25.000Z</updated>
+    <summary>深入讲解游戏引擎面向数据编程（DOP）与任务系统，涵盖并行编程基础、多线程架构、协程与Fiber任务系统、缓存优化、ECS架构及Unity DOTS与虚幻Mass系统的实践应用。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 网络游戏进阶架构：同步算法、MMO与反作弊（十九）</title>
+    <link href="https://cherry-white.github.io/posts/d8819d45.html"/>
+    <id>https://cherry-white.github.io/posts/d8819d45.html</id>
+    <published>2023-04-25T13:25:21.000Z</published>
+    <updated>2023-04-25T13:25:21.000Z</updated>
+    <summary>深入讲解网络游戏进阶架构，涵盖角色位移同步的内插与外插算法、命中判定、MMO网络架构、带宽优化（AOI/数据压缩）及反作弊技术，助力构建可扩展的游戏世界。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 网络游戏架构基础：协议、同步与拓扑设计（十八）</title>
+    <link href="https://cherry-white.github.io/posts/af86add3.html"/>
+    <id>https://cherry-white.github.io/posts/af86add3.html</id>
+    <published>2023-04-24T14:33:57.000Z</published>
+    <updated>2023-04-24T14:33:57.000Z</updated>
+    <summary>深入讲解网络游戏架构基础，涵盖TCP/UDP协议、自定义可靠UDP、时钟同步、RPC远程调用、P2P与专用服务器拓扑，以及快照同步、帧同步、状态同步三大游戏同步技术。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 高级AI系统：HTN、GOAP与强化学习（十七）</title>
+    <link href="https://cherry-white.github.io/posts/3f39b042.html"/>
+    <id>https://cherry-white.github.io/posts/3f39b042.html</id>
+    <published>2023-04-20T12:13:50.000Z</published>
+    <updated>2023-04-20T12:13:50.000Z</updated>
+    <summary>深入讲解游戏引擎高级AI技术，涵盖层次任务网络（HTN）、目标导向行动规划（GOAP）、蒙特卡洛树搜索（MCTS）及机器学习与强化学习在游戏中的应用。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 基础AI系统：寻路、转向与行为树（十六）</title>
+    <link href="https://cherry-white.github.io/posts/bd4c9b3a.html"/>
+    <id>https://cherry-white.github.io/posts/bd4c9b3a.html</id>
+    <published>2023-04-15T13:16:55.000Z</published>
+    <updated>2023-04-15T13:16:55.000Z</updated>
+    <summary>深入讲解游戏引擎基础AI技术，涵盖寻路系统（NavMesh、A*算法）、转向行为、群体模拟、感知系统及有限状态机与行为树等经典决策算法。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 游戏引擎的Gameplay玩法系统基础（十五）</title>
+    <link href="https://cherry-white.github.io/posts/12878169.html"/>
+    <id>https://cherry-white.github.io/posts/12878169.html</id>
+    <published>2023-03-30T14:11:41.000Z</published>
+    <updated>2023-03-30T14:11:41.000Z</updated>
+    <summary>深入讲解游戏引擎Gameplay玩法系统基础，涵盖事件机制、发布订阅模式、脚本系统、可视化脚本及3C（角色、控制、镜头）设计原则。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 引擎工具链高级概念与应用（十四）</title>
+    <link href="https://cherry-white.github.io/posts/beb0dcfb.html"/>
+    <id>https://cherry-white.github.io/posts/beb0dcfb.html</id>
+    <published>2023-03-29T14:26:49.000Z</published>
+    <updated>2023-03-29T14:26:49.000Z</updated>
+    <summary>深入讲解游戏引擎工具链的高级应用，涵盖世界编辑器、反射与游戏逻辑、叙事工具设计、协同编辑流程及插件架构等关键技术。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 引擎工具链基础：GUI、序列化与Schema系统（十三）</title>
+    <link href="https://cherry-white.github.io/posts/9696e8dc.html"/>
+    <id>https://cherry-white.github.io/posts/9696e8dc.html</id>
+    <published>2023-03-23T14:10:00.000Z</published>
+    <updated>2023-03-23T14:10:00.000Z</updated>
+    <summary>深入解析游戏引擎工具链的基础架构，涵盖GUI设计模式（MVC/MVP/MVVM）、资产序列化与加载、Schema系统、WYSIWYG原则及插件可拓展性等核心概念。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 游戏引擎中的粒子和声效系统（十二）</title>
+    <link href="https://cherry-white.github.io/posts/277d96a5.html"/>
+    <id>https://cherry-white.github.io/posts/277d96a5.html</id>
+    <published>2023-03-22T14:20:38.000Z</published>
+    <updated>2023-03-22T14:20:38.000Z</updated>
+    <summary>深入讲解游戏引擎中的粒子系统与声效系统，涵盖粒子发射器、GPU粒子、并行排序、3D音频渲染、混响与多普勒效应等核心技术。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 游戏引擎中物理系统的高级应用（十一）</title>
+    <link href="https://cherry-white.github.io/posts/be812c00.html"/>
+    <id>https://cherry-white.github.io/posts/be812c00.html</id>
+    <published>2023-03-21T14:20:04.000Z</published>
+    <updated>2023-03-21T14:20:04.000Z</updated>
+    <summary>深入讲解游戏引擎物理系统的高级应用，包括角色控制器、布料仿真、破坏效果以及物理引擎与游戏玩法的整合方法，帮助开发者实现复杂物理互动。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 游戏引擎中物理系统的基础理论和算法（十）</title>
+    <link href="https://cherry-white.github.io/posts/de5d97c9.html"/>
+    <id>https://cherry-white.github.io/posts/de5d97c9.html</id>
+    <published>2023-02-20T15:59:59.000Z</published>
+    <updated>2023-02-20T15:59:59.000Z</updated>
+    <summary>系统讲解游戏引擎物理系统的基础理论与算法，包括刚体动力学、碰撞检测、约束求解以及物理引擎的性能优化策略，帮助开发者构建真实物理互动。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 高级动画技术：动画树、IK和表情动画（九）</title>
+    <link href="https://cherry-white.github.io/posts/649819f1.html"/>
+    <id>https://cherry-white.github.io/posts/649819f1.html</id>
+    <published>2022-10-13T12:47:12.000Z</published>
+    <updated>2022-10-13T12:47:12.000Z</updated>
+    <summary>深入讲解游戏引擎高级动画技术，包括动画混合、动画状态机、逆运动学（IK）以及面部表情动画系统，帮助开发者实现自然流畅的角色动作。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 游戏引擎的动画技术基础（八）</title>
+    <link href="https://cherry-white.github.io/posts/b1eb3151.html"/>
+    <id>https://cherry-white.github.io/posts/b1eb3151.html</id>
+    <published>2022-10-09T13:10:36.000Z</published>
+    <updated>2022-10-09T13:10:36.000Z</updated>
+    <summary>全面介绍游戏引擎动画技术基础，包括骨骼动画、蒙皮动画、动画剩切以及动画压缩技术，帮助开发者掌握游戏角色动画系统的实现原理。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 游戏中渲染管线、后处理和其他的一切（七）</title>
+    <link href="https://cherry-white.github.io/posts/ed8f511c.html"/>
+    <id>https://cherry-white.github.io/posts/ed8f511c.html</id>
+    <published>2022-09-21T11:33:38.000Z</published>
+    <updated>2022-09-21T11:33:38.000Z</updated>
+    <summary>系统讲解游戏渲染管线的完整流程，包括前向渲染、延迟渲染、环境光遮蔽、后处理效果以及渲染优化策略，帮助开发者构建高性能渲染系统。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+  <entry>
+    <title>现代游戏引擎 - 游戏中地形大气和云的渲染（六）</title>
+    <link href="https://cherry-white.github.io/posts/aa8fbdb6.html"/>
+    <id>https://cherry-white.github.io/posts/aa8fbdb6.html</id>
+    <published>2022-09-14T14:27:01.000Z</published>
+    <updated>2022-09-14T14:27:01.000Z</updated>
+    <summary>详细介绍游戏引擎中地形、大气散射和云层的渲染技术，包括 Heightmap、地形分块、大气散射模型以及体积云渲染，帮助开发者实现真实自然场景效果。</summary>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/categories/游戏引擎/"/>
+    <category term="游戏引擎" scheme="https://cherry-white.github.io/tags/游戏引擎/"/>
+    <category term="games104" scheme="https://cherry-white.github.io/tags/games104/"/>
+  </entry>
+</feed>
