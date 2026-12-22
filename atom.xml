@@ -17,11 +17,11 @@
     <updated>2026-12-20T05:00:00.000Z</updated>
     <summary>结合 2026 年 12 月 Unity 6.7 LTS、Unity CLI、Pipeline 与 Codely 的最新进展，从游戏客户端工程师视角梳理 AI Agent 进入 Unity 工程后的工作方式、能力边界和落地准备。</summary>
     <category term="Career" scheme="https://cherry-white.github.io/categories/Career/"/>
-    <category term="AI" scheme="https://cherry-white.github.io/tags/AI/"/>
-    <category term="游戏开发" scheme="https://cherry-white.github.io/tags/游戏开发/"/>
     <category term="Unity" scheme="https://cherry-white.github.io/tags/Unity/"/>
+    <category term="AI" scheme="https://cherry-white.github.io/tags/AI/"/>
     <category term="Agent" scheme="https://cherry-white.github.io/tags/Agent/"/>
     <category term="工具链" scheme="https://cherry-white.github.io/tags/工具链/"/>
+    <category term="游戏开发" scheme="https://cherry-white.github.io/tags/游戏开发/"/>
   </entry>
   <entry>
     <title>游戏客户端 AI 应用 + AIGC 工具链工程师：需要学什么？怎么学？</title>
@@ -32,8 +32,8 @@
     <summary>系统梳理游戏客户端 AI 应用 + AIGC 工具链工程师的核心技能树、学习路线与实践建议，帮助有游戏开发背景的工程师向 AI 方向转型。</summary>
     <category term="Career" scheme="https://cherry-white.github.io/categories/Career/"/>
     <category term="AI" scheme="https://cherry-white.github.io/tags/AI/"/>
-    <category term="AIGC" scheme="https://cherry-white.github.io/tags/AIGC/"/>
     <category term="游戏开发" scheme="https://cherry-white.github.io/tags/游戏开发/"/>
+    <category term="AIGC" scheme="https://cherry-white.github.io/tags/AIGC/"/>
     <category term="学习路线" scheme="https://cherry-white.github.io/tags/学习路线/"/>
   </entry>
   <entry>
